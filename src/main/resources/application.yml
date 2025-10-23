@@ -6,15 +6,18 @@ spring:
   application:
     name: loan-application-mcp-server
   
-  # MCP Server WebFlux Configuration
+  # Spring AI MCP Server Configuration
   ai:
     mcp:
       server:
         name: loan-application-mcp-server
         version: 1.0.0
-        description: MCP Server for Loan Application Services
+        type: SYNC
         stdio: false
-        type: ASYNC
+        sse-message-endpoint: /mcp/message
+        resource-change-notification: true
+        tool-change-notification: true
+        prompt-change-notification: true
   
   # WebClient Configuration
   webflux:
