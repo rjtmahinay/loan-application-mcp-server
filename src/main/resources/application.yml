@@ -1,0 +1,29 @@
+# MCP Server Configuration
+server:
+  port: 8080
+
+spring:
+  application:
+    name: loan-application-mcp-server
+  
+  # MCP Server WebFlux Configuration
+  ai:
+    mcp:
+      server:
+        name: loan-application-mcp-server
+        version: 1.0.0
+        description: MCP Server for Loan Application Services
+        stdio: false
+        type: ASYNC
+  
+  # WebClient Configuration
+  webflux:
+    base-path: /api
+
+# Logging Configuration
+logging:
+  level:
+    com.rjtmahinay.mcp: DEBUG
+    org.springframework.ai.mcp: DEBUG
+    reactor.netty: INFO
+    org.springframework.ai: DEBUG
